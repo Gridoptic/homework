@@ -1,8 +1,8 @@
-const FIRST_NAME = "Иван";
-const LAST_NAME = "Иванов";
+const FIRST_NAME = "Кирилл";
+const LAST_NAME = "Вихрев";
 const IS_STUDENT = true;
 
-const AGE = 20;
+const AGE = 28;
 const CURRENT_YEAR = 2026;
 const BIRTH_YEAR = CURRENT_YEAR - AGE;
 

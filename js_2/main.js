@@ -15,7 +15,6 @@ const DISCOUNT = AGE < 18 ? 10 : (AGE <= 65 ? 20 : 30);
 
 console.log(`Ваша скидка: ${DISCOUNT}%`);
 
-
 // Задача 2.1
 const age = 70;
 let discount;
@@ -32,7 +31,6 @@ switch (true) {
 }
 
 console.log(`Ваша скидка: ${discount}%`);
-
 
 // Задача 3
 const username = prompt("Введите имя пользователя:");
