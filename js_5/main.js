@@ -43,3 +43,5 @@ function callAllMethods(obj) {
   }
 }
 
+callAllMethods(myObject);
+
